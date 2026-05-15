@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449007878717",
+    "project_id": "sales-712df",
+    "storage_bucket": "sales-712df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449007878717:android:9de3e283014c31cccee054",
+        "android_client_info": {
+          "package_name": "edu.itvo.sales"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpvVfEFnGwC3_k9sjh4C-41VAVKXUXr9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
